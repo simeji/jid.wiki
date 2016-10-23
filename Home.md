@@ -5,6 +5,9 @@ json incremental digger
 
 You can drill down incrementally by filtering query like [jq](https://stedolan.github.io/jq/)
 
+## Demo
+
+![demo-jig-main](https://github.com/simeji/jig/wiki/images/demo-jig-main.gif)
 
 ## Installation
 
