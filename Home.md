@@ -7,7 +7,7 @@ You can drill down incrementally by filtering query like [jq](https://stedolan.g
 
 ## Demo
 
-![demo-jig-main](https://github.com/simeji/jig/wiki/images/demo-jig-main.gif)
+![demo-jig-main](https://github.com/simeji/jig/wiki/images/demo-jig-main-640.gif)
 
 ## Installation
 
