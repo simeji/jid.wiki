@@ -1,19 +1,19 @@
-Welcome to the jig wiki!
+Welcome to the jid wiki!
 
-# jig
+# jid
 json incremental digger
 
 You can drill down incrementally by filtering query like [jq](https://stedolan.github.io/jq/)
 
 ## Demo
 
-![demo-jig-main](https://github.com/simeji/jig/wiki/images/demo-jig-main-640.gif)
+![demo-jid-main](https://github.com/simeji/jid/wiki/images/demo-jid-main-640.gif)
 
 ## Installation
 
-### Just use "jig" command
+### Just use "jid" command
 
 Please download binary from below
 
-https://github.com/simeji/jig/releases
+https://github.com/simeji/jid/releases
 
