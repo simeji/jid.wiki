@@ -7,10 +7,14 @@ You can drill down incrementally by filtering query like [jq](https://stedolan.g
 
 ## Demo
 
-![demo-jid-main](https://github.com/simeji/jid/wiki/images/demo-jid-main-640.gif)
+select key
 
-with aws cli
-![demo-jid-aws](https://github.com/simeji/jid/wiki/images/demo-jid-aws-640.gif)
+![jid-select-001](https://github.com/user-attachments/assets/b37e5a62-e9e4-4ec5-9cc8-e4ca9180a744)
+
+JMESPATH functions
+
+![jid-function-001](https://github.com/user-attachments/assets/d6cb5cc7-4e66-4b66-b7bb-c4cc50e8b050)
+
 
 ## Installation
 
