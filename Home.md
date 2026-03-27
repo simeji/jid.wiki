@@ -1,7 +1,11 @@
 Welcome to the jid wiki!
 
+
 # jid
 json incremental digger
+
+<img width="677" height="685" alt="jid-icon" src="https://github.com/user-attachments/assets/78b0ee4c-2171-4557-b690-50d503f91190" />
+
 
 You can drill down incrementally by filtering query like [jq](https://stedolan.github.io/jq/)
 
