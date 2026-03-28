@@ -19,6 +19,11 @@ JMESPATH functions
 
 ![jid-function-001](https://github.com/user-attachments/assets/d6cb5cc7-4e66-4b66-b7bb-c4cc50e8b050)
 
+With initial query
+
+
+![jid-initial-001](https://github.com/user-attachments/assets/d4ef1067-ccd1-401d-8cc3-eef4eef96109)
+
 
 ## Installation
 
